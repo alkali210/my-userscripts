@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         KDays 签到提示
 // @namespace    https://bbs2.kdays.net/
-// @version      1.0.0
+// @version      1.0.1
 // @description  在 KDays Next 首页导航栏显示签到状态提示
 // @match        https://bbs2.kdays.net/*
 // @grant        none
@@ -135,6 +135,19 @@
 
       @media (prefers-reduced-motion: reduce) {
         #${BUTTON_ID} { transition: none; }
+      }
+
+      @media (max-width: 768px) {
+        #${BUTTON_ID} {
+          width: 34px;
+          min-width: 34px;
+          padding: 6px;
+          gap: 0;
+        }
+
+        #${BUTTON_ID} span {
+          display: none;
+        }
       }
     `;
     (document.head || document.documentElement).appendChild(style);
