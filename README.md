@@ -1,1 +1,0 @@
-# Userscripts for KDays forum
